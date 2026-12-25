@@ -14,3 +14,5 @@ print(f"Mechanical output power: {output_power} W")
 # Practice: learning how to stage individual files in Git.
 
 # Feature branch practice: testing independent development.
+
+# GitHub practice: learning how to pull remote changes.
