@@ -7,7 +7,7 @@ power = voltage * current
 
 print(f"Electrical input power: {power} W")
 
-efficiency = 0.90
+efficiency = 0.85
 
 output_power = power * efficiency
 
