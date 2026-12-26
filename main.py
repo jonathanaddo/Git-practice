@@ -9,6 +9,7 @@ print(f"Electrical input power: {power} W")
 
 efficiency = 0.85
 
+
 output_power = power * efficiency
 
 print(f"Mechanical output power: {output_power} W")
