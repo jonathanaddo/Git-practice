@@ -25,3 +25,5 @@ print(f"Mechanical output power: {output_power} W")
 # Practising GitHub Pull Requests
 
 # Testing GitHub branch protection.
+
+# Testing enforced branch protection.
