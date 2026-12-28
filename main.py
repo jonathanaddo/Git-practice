@@ -1,18 +1,32 @@
-# Remote practice: creating an independent GitHub commit.
 
-voltage = 220
-current = 10
-
-power = voltage * current
-
-print(f"Electrical input power: {power} W")
-
-efficiency = 0.85
+def calculate_electrical_power(voltage, current):
+    return voltage * current
 
 
-output_power = power * efficiency
+def calculate_mechanical_output_power(input_power, efficiency):
+    return input_power * efficiency
 
-print(f"Mechanical output power: {output_power} W")
+
+def main():
+    voltage = 220
+    current = 10
+
+    power = calculate_electrical_power(voltage, current)
+
+    print(f"Electrical input power: {power} W")
+
+    efficiency = 0.85
+
+    output_power = calculate_mechanical_output_power(
+        power, efficiency
+    )
+
+    print(f"Mechanical output power: {output_power} W")
+
+
+if __name__ == "__main__":
+    main()
+
 
 # Practice: learning how to stage individual files in Git.
 
