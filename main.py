@@ -23,3 +23,5 @@ print(f"Mechanical output power: {output_power} W")
 # Local practice: creating a commit independently.
 
 # Practising GitHub Pull Requests
+
+# Testing GitHub branch protection.
