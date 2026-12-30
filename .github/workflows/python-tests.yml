@@ -1,7 +1,9 @@
 
 name: Python Tests
 
-on: push
+on:
+  push:
+  pull_request:
 
 jobs:
   test:
@@ -18,3 +20,6 @@ jobs:
 
       - name: Check Python version
         run: python --version
+
+      - name: Run automated tests
+        run: python -m unittest -v
