@@ -1,0 +1,9 @@
+tempCodeRunnerFile.python
+
+# Python cache files and directories
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
